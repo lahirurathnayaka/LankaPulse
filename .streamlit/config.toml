@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#1E6B57"
+backgroundColor = "#F6F7F9"
+secondaryBackgroundColor = "#EDEFF3"
+textColor = "#1B2433"
+borderColor = "#E2E6EC"
+baseRadius = "0.6rem"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#15243B"
+secondaryBackgroundColor = "#22344F"
+textColor = "#DDE3EC"
+primaryColor = "#E3A33A"
+borderColor = "#2A3B57"
+
+[browser]
+gatherUsageStats = false
